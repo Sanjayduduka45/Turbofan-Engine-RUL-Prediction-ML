@@ -1,0 +1,47 @@
+Task1.ipynb
+Task2.ipynb
+Task2.py
+scaler.pkl
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models
+*.pkl
+
+# Predictions
+*predictions.csv
+
+# CatBoost
+catboost_info/
+
+# Mac
+.DS_Store
+
+# Data Files
+DataFD001/
+DataFD002/
+DataFD003/
+DataFD004/
+*.pkl
+*.csv
+catboost_info/
+.DS_Store
+.ipynb_checkpoints/
+FD001/FD001/feature_display_names_FD001.pkl
+FD001/FD001/final_compact_rul_model_FD001.pkl
+FD001/FD001/top_selected_features_FD001.pkl
+FD001/feature_columns.pkl
+FD001/feature_display_names_FD001.pkl
+FD001/final_compact_rul_model_FD001.pkl
+FD001/top_selected_features_FD001.pkl
+FD002/fd002_dashboard_features.pkl
+FD002/fd002_dashboard_model.pkl
+FD002/scaler.pkl
+FD003/fd003_dashboard_features.pkl
+FD003/fd003_dashboard_model.pkl
+FD004/FD004_feature_columns.pkl
+FD004/FD004_rul_model.pkl
